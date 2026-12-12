@@ -1,6 +1,6 @@
 # Cipher Chronicles — Classical Cryptography Blog & Interactive Lab
 
-#live link: https://ciper-delta.vercel.app/
+## live link: https://ciper-delta.vercel.app/
 
 An interactive portfolio blog exploring classical cryptography, built for **ICT 4105 (Cryptography & Cyber Law)** at the **Department of ICT, Mawlana Bhashani Science and Technology University (MBSTU)**.
 
